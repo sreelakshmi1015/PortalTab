@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PortalTab</title>
+  <meta name="description" content="A ball that travels between two browser windows placed side by side.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage" aria-label="Physics canvas with a bouncing ball"></canvas>
+  <div id="portals" aria-hidden="true"></div>
+
+  <aside class="hud" aria-label="Status">
+    <div class="row"><span class="k">Window</span><span id="hudId" class="v mono">-</span></div>
+    <div class="row">
+      <span class="k">Peers</span>
+      <span class="v"><span id="hudDot" class="dot"></span><span id="hudPeers">Searching</span></span>
+    </div>
+    <div class="row"><span class="k">Left edge</span><span id="hudLeft" class="v">Wall</span></div>
+    <div class="row"><span class="k">Right edge</span><span id="hudRight" class="v">Wall</span></div>
+    <div class="row"><span class="k">Ball</span><span id="hudBall" class="v">-</span></div>
+    <div class="row"><span class="k">Bounds</span><span id="hudBounds" class="v mono">-</span></div>
+    <button type="button" id="spawnBtn" class="btn">Reset / Spawn ball</button>
+  </aside>
+
+  <p id="hint" class="hint"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
